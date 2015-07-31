@@ -1,4 +1,4 @@
-composer require "askedio/l5cp-module:dev-l5cp-user"
+composer require "askedio/l5cp-module:dev-master"
 
 
 * Fork
